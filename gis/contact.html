@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Localisation | GIS — Groupe d'Ingénierie et de Services</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/logo-gis.png">
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <img src="images/logo-gis.png" alt="GIS — Groupe d'Ingénierie et de Services" class="logo-img">
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="references.html">Références</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Contactez-nous</h1>
+        <p>Présentez-nous votre besoin en étude, supervision, géologie, géotechnique ou VRD.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+
+          <!-- Coordonnées -->
+          <div class="contact-box">
+            <h2>Nos coordonnées</h2>
+
+            <div class="info-item">
+              <strong>Téléphone principal &amp; WhatsApp :</strong>
+              <a href="tel:+22236270579">+222 36 27 05 79</a>
+            </div>
+
+            <div class="info-item">
+              <strong>Autres lignes (GIS) :</strong>
+              <span>
+                <a href="tel:+22236240232">+222 36 24 02 32</a> &nbsp;|&nbsp;
+                <a href="tel:+22242260101">+222 42 26 01 01</a>
+              </span>
+            </div>
+
+            <div class="info-item">
+              <strong>Email :</strong>
+              <a href="mailto:gis.mauritanie@gmail.com">gis.mauritanie@gmail.com</a>
+            </div>
+
+            <div class="info-item">
+              <strong>Siège social :</strong>
+              <span>NOT M581, Route NDB — Nouakchott, Mauritanie</span>
+            </div>
+
+            <div class="info-item">
+              <strong>Bureaux :</strong>
+              <span>Tevragh Zeina (bâtiment RDC : bureaux &amp; salle de réunion)</span>
+            </div>
+
+            <div class="contact-actions">
+              <a href="tel:+22236270579" class="btn btn-call">📞 Appeler</a>
+              <a href="https://wa.me/22236270579" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">WhatsApp</a>
+              <a href="mailto:gis.mauritanie@gmail.com" class="btn btn-primary">Envoyer un email</a>
+            </div>
+          </div>
+
+          <!-- Formulaire -->
+          <div class="contact-box">
+            <h2>Envoyer une demande</h2>
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="nom">Nom complet / Organisation *</label>
+                <input type="text" id="nom" required placeholder="Votre nom ou entreprise">
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" required placeholder="exemple@email.com">
+              </div>
+              <div class="form-group">
+                <label for="telephone">Téléphone</label>
+                <input type="tel" id="telephone" placeholder="+222 XX XX XX XX">
+              </div>
+              <div class="form-group">
+                <label for="objet">Service concerné</label>
+                <select id="objet">
+                  <option value="geologie">Géologie &amp; Exploration minière</option>
+                  <option value="geotechnique">Géotechnique &amp; Reconnaissance des sols</option>
+                  <option value="vrd">Routes &amp; VRD</option>
+                  <option value="hydraulique">Hydraulique &amp; Assainissement</option>
+                  <option value="batiment">Bâtiments, Génie civil &amp; Travaux</option>
+                  <option value="topo">Topographie &amp; Relevés 2D/3D</option>
+                  <option value="conseil">Conseil, faisabilité &amp; expertise</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Description du projet *</label>
+                <textarea id="message" rows="4" required placeholder="Décrivez brièvement votre projet, sa localisation et vos délais..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Envoyer</button>
+              <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+        </div>
+
+        <!-- Localisation Google Maps -->
+        <div class="map-container">
+          <h3>Notre localisation — Nouakchott, Mauritanie</h3>
+
+          <!-- Encart actif sans erreur de blocage Google (à supprimer si vous collez l'iframe ci-dessous) -->
+          <div class="map-placeholder">
+            <strong>GIS — Groupe d'Ingénierie et de Services</strong>
+            <p>Retrouvez notre position exacte et tracez votre itinéraire directement dans Google Maps.</p>
+          </div>
+
+          <!--
+            Pour afficher la carte interactive directement dans la page :
+            1. Ouvrez https://maps.app.goo.gl/Fk2xFcVStjHkRbso7
+            2. Cliquez sur Partager > Intégrer une carte > Copier le contenu HTML
+            3. Supprimez le bloc <div class="map-placeholder">...</div> ci-dessus
+               et décommentez / remplacez la balise <iframe> ci-dessous par le code copié :
+
+          <iframe
+            title="Localisation GIS — Nouakchott, Mauritanie"
+            src="https://www.google.com/maps/embed?pb=COLLER_VOTRE_CODE_ICI"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+          -->
+
+          <div class="map-footer">
+            <a
+              href="https://maps.app.goo.gl/Fk2xFcVStjHkRbso7"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-call">
+              📍 Ouvrir l'itinéraire dans Google Maps
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-box">
+            <img src="images/logo-gis.png" alt="GIS — Groupe d'Ingénierie et de Services" class="footer-logo">
+          </div>
+          <span>Nouakchott, Mauritanie</span>
+        </div>
+        <div>
+          Tél : <a href="tel:+22236270579">+222 36 27 05 79</a> &nbsp;|&nbsp;
+          Email : <a href="mailto:gis.mauritanie@gmail.com">gis.mauritanie@gmail.com</a>
+        </div>
+      </div>
+      <p class="footer-copy">&copy; 2026 GIS — Groupe d'Ingénierie et de Services. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
